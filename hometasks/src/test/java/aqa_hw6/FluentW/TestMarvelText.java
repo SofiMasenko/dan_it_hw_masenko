@@ -1,4 +1,4 @@
-package aqa_hw5.FluentW;
+package aqa_hw6.FluentW;
 
 import junit.framework.Assert;
 import org.openqa.selenium.By;

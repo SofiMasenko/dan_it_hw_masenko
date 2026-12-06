@@ -1,4 +1,4 @@
-package aqa_hw5.ExplicitW;
+package aqa_hw6.ExplicitW;
 
 import junit.framework.Assert;
 import org.openqa.selenium.By;
