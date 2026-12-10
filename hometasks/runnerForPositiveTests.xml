@@ -1,0 +1,15 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Test Classes Suite">
+    <test name="Positive tests">
+        <groups>
+            <run>
+                <include name="positive"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="aqa_hw7.GetInvaliDLoginData"/>
+            <class name="aqa_hw7.VerifyTextsTests"/>
+            <class name="aqa_hw7.VerifyTitleCatalogItems"/>
+        </classes>
+    </test>
+</suite>
