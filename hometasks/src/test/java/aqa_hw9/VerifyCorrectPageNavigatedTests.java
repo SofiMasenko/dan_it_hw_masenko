@@ -1,4 +1,4 @@
-package aqa_hw8;
+package aqa_hw9;
 
 import org.testng.Assert;
 import org.testng.annotations.Test;
@@ -11,15 +11,15 @@ public class VerifyCorrectPageNavigatedTests extends BaseTest {
 
         int firstCategory = 1;
 
-        HomePage homePage = new HomePage(getDriver());
+        HomePage homePage = new HomePage();
         homePage.clickOnMainMenuButton();
 
-        CatalogMainMenuPage catalogMainMenuPage = new CatalogMainMenuPage(getDriver());
+        CatalogMainMenuPage catalogMainMenuPage = new CatalogMainMenuPage();
         String expectedCategoryName = catalogMainMenuPage.getCategoryName(firstCategory);
 
         catalogMainMenuPage.clickOnCategory(firstCategory);
 
-        CategoryDetailsPage categoryDetailsPage = new CategoryDetailsPage(getDriver());
+        CategoryDetailsPage categoryDetailsPage = new CategoryDetailsPage();
         String actualCategoryName = categoryDetailsPage.getCategoryPageTitle();
 
         Assert.assertTrue(actualCategoryName.contains(expectedCategoryName));
@@ -31,18 +31,18 @@ public class VerifyCorrectPageNavigatedTests extends BaseTest {
         int secondCategory = 2;
         int secondSubcategoryIndex = 2;
 
-        HomePage homePage = new HomePage(getDriver());
+        HomePage homePage = new HomePage();
         homePage.clickOnMainMenuButton();
 
-        CatalogMainMenuPage catalogMainMenuPage = new CatalogMainMenuPage(getDriver());
+        CatalogMainMenuPage catalogMainMenuPage = new CatalogMainMenuPage();
         catalogMainMenuPage.clickOnCategory(secondCategory);
 
-        CategoryDetailsPage categoryDetailsPage = new CategoryDetailsPage(getDriver());
+        CategoryDetailsPage categoryDetailsPage = new CategoryDetailsPage();
         String expectedSubcategoryName = categoryDetailsPage.getSubcategoryLinkButtonName(secondSubcategoryIndex);
 
         categoryDetailsPage.clickOnSubcategory(secondSubcategoryIndex);
 
-        SubcategoryDetailsPage subcategoryDetailsPage = new SubcategoryDetailsPage(getDriver());
+        SubcategoryDetailsPage subcategoryDetailsPage = new SubcategoryDetailsPage();
         String actualSubcategoryName = subcategoryDetailsPage.getSubcategoryPageTitleName();
 
         Assert.assertTrue(actualSubcategoryName.contains(expectedSubcategoryName));

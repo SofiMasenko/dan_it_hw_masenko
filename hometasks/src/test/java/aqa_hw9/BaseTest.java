@@ -1,6 +1,5 @@
-package lecture_examples.SelenideWithOOP;
+package aqa_hw9;
 
-import com.codeborne.selenide.Selenide;
 import org.testng.annotations.BeforeMethod;
 
 import static com.codeborne.selenide.Selenide.open;
@@ -8,10 +7,7 @@ import static com.codeborne.selenide.Selenide.open;
 public class BaseTest {
 
     @BeforeMethod
-    public void openSite (){
+   public void openSite () {
         open("https://hotline.ua/");
     }
-
-
-
 }
